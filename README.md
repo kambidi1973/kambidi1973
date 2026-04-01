@@ -1,58 +1,114 @@
-## Gopala Rao Kambidi
+# Gopala Rao Kambidi
 
-**Senior Technology Architect** with 21+ years in VoIP, IMS, Telecommunications, and IP Networking.  
-M.Tech in Telecom Systems Engineering from **IIT Kharagpur**.
+**Senior Technology Architect / Technical Manager** — 21+ years building carrier-grade VoIP, IMS, and Telecom solutions  
+**M.Tech, IIT Kharagpur** — Telecommunications Systems Engineering
 
-I design and deliver carrier-grade voice and data solutions. My work spans protocol architecture, system design, cloud deployment, quality assurance, and engineering leadership across enterprise telecom networks.
+Currently architecting enterprise provisioning and voice platforms at Infosys for Verizon and Comcast. Previously led VoIP product development at TATA ELXSI, built ISDN-PBX systems and VoIP gateways at ITI Ltd R&D.
 
----
-
-### Domain Expertise
-
-**Voice & Unified Communications** — SIP/H.323/MGCP architecture, Session Border Controllers (ACME, BroadSoft), SIP Trunking, Hosted PBX, PRI Trunking, IMS (IP Multimedia Subsystem), VoIP quality engineering (ITU-T G.107 E-model, MOS, R-factor), WebRTC-SIP interworking, codec negotiation, SRTP/DTLS-SRTP
-
-**Telecom & Networking** — OSS/BSS provisioning, order management, number porting (LNP), 5G core architecture (AMF, SMF, UPF, NSSF), network slicing, SDN/NFV orchestration (ETSI MANO), cable technologies (DOCSIS 3.1, PacketCable 2.0)
-
-**Software Engineering** — Java/J2EE, Spring Boot, Spring Cloud microservices, Python, C/C++, REST APIs, Kubernetes, Docker, AWS, DevOps, CI/CD
+I build the systems that make phone calls work.
 
 ---
 
-### Open Source Contributions & Projects
+### Technical Focus
 
-Contributing to and building tools for the VoIP and telecom open source ecosystem:
+```
+Voice Engineering       SIP | H.323 | MGCP | MEGACO | RTP/RTCP | SRTP
+                        WebRTC | SDP | ICE/STUN/TURN | DTLS-SRTP
 
-| Project | Description |
-|---------|-------------|
-| [kamailio](https://github.com/kamailio/kamailio) | Contributing to the leading open source SIP server |
-| [free5gc](https://github.com/free5gc/free5gc) | Open source 5G core network — testing and documentation |
-| [HOMER](https://github.com/sipcapture/homer) | SIP/VoIP packet capture and monitoring platform |
-| [sip-flow-analyzer](https://github.com/kambidi1973/sip-flow-analyzer) | SIP/RTP protocol analysis toolkit with ITU-T G.107 MOS estimation |
-| [ims-cloud-core](https://github.com/kambidi1973/ims-cloud-core) | Cloud-native 3GPP IMS core network simulator |
-| [telecom-provision-engine](https://github.com/kambidi1973/telecom-provision-engine) | OSS/BSS provisioning and order management platform |
-| [ai-voip-quality](https://github.com/kambidi1973/ai-voip-quality) | ML-powered VoIP quality prediction and anomaly detection |
-| [5g-network-slice-manager](https://github.com/kambidi1973/5g-network-slice-manager) | 5G network slice lifecycle management with ETSI MANO |
-| [webrtc-sip-bridge](https://github.com/kambidi1973/webrtc-sip-bridge) | WebRTC-SIP gateway with SDP translation and media relay |
+IMS / 3GPP              P-CSCF | I-CSCF | S-CSCF | HSS | AS
+                        Diameter Cx/Dx/Sh | iFC | AKA Authentication
 
----
+5G / NFV / SDN          AMF | SMF | UPF | NSSF | NRF | PCF
+                        ETSI MANO | Network Slicing | VNF Orchestration
 
-### Professional Background
+OSS/BSS                 Service Provisioning | Order Management | LNP
+                        Billing/Rating | Inventory | Number Porting
 
-**Infosys Ltd** — Senior Technology Architect (2016–Present)  
-VDDS provisioning platform for Verizon (Java/Spring Boot, AWS). Comcast Business Class Voice — SIP Trunking, BVE, Commercial IMS, Cross Rate Center Porting.
+Infrastructure          SBC (ACME, BroadSoft) | CMTS (Cisco, Arris)
+                        Cable (DOCSIS 3.1, PacketCable 2.0)
 
-**TATA ELXSI / TekWissen** — Senior Specialist / Senior Architect (2004–2016)  
-BroadSoft certification, ACME SBC integration, voice automation (TELTAF), AVAYA IP phones, LifeSize video conferencing gateway.
+Languages & Frameworks  Java 17 | Spring Boot | Spring Cloud | Python
+                        C/C++ | FastAPI | REST | Microservices
 
-**ITI Ltd** — Executive Engineer / Research Scientist (1997–2004)  
-VoIP gateway design, ISDN-PBX development, SS7 signaling, embedded systems.
+Cloud & DevOps          AWS | Docker | Kubernetes | Helm
+                        Jenkins | CI/CD | GitLab | Terraform
+```
 
 ---
 
-### Education
+### Open Source
 
-**M.Tech** — IIT Kharagpur, Telecom Systems Engineering (1997)  
-**B.Tech** — JNTU Kakinada, Electronics & Communications (1995)
+Active contributor to the VoIP and telecom open source ecosystem. Building tools and contributing to projects used in production networks worldwide.
+
+**My Projects**
+
+| Repository | Tech | What It Does |
+|:-----------|:-----|:-------------|
+| [`sip-flow-analyzer`](https://github.com/kambidi1973/sip-flow-analyzer) | Python | Full SIP/RTP protocol analysis — parser, call flow engine, PCAP reader, load tester, QoS monitor with ITU-T G.107 E-model MOS scoring |
+| [`ims-cloud-core`](https://github.com/kambidi1973/ims-cloud-core) | Java / Spring Boot | Cloud-native 3GPP IMS core — P-CSCF, S-CSCF, HSS, Telephony AS as microservices with Diameter Cx simulation |
+| [`ai-voip-quality`](https://github.com/kambidi1973/ai-voip-quality) | Python / ML | ML pipeline for VoIP quality — MOS prediction, anomaly detection, Erlang B/C capacity planning, codec recommendation |
+| [`telecom-provision-engine`](https://github.com/kambidi1973/telecom-provision-engine) | Java / Spring Cloud | OSS/BSS provisioning platform — order management, workflow engine, number porting, billing, 8 microservices |
+| [`5g-network-slice-manager`](https://github.com/kambidi1973/5g-network-slice-manager) | Python / FastAPI | 5G network slice lifecycle — ETSI MANO orchestration, eMBB/URLLC/mMTC templates, SLA monitoring |
+| [`webrtc-sip-bridge`](https://github.com/kambidi1973/webrtc-sip-bridge) | Python / JS | WebRTC↔SIP gateway — SDP translation (ICE, DTLS-SRTP, BUNDLE), SIP transaction layer, browser softphone |
+| [`sbc-guardian`](https://github.com/kambidi1973/sbc-guardian) | Python | Multi-vendor SBC fleet management — config versioning, real-time analytics, capacity planning |
+| [`sip-sentinel`](https://github.com/kambidi1973/sip-sentinel) | Python | SIP security auditor — deep packet inspection, RFC 3261 compliance, vulnerability detection |
+
+**Contributing To**
+
+| Project | Stars | Role |
+|:--------|:------|:-----|
+| [Kamailio](https://github.com/kamailio/kamailio) | 2.8k ★ | SIP server — testing, SIP module contributions |
+| [Asterisk](https://github.com/asterisk/asterisk) | 3.2k ★ | PBX platform — VoIP integration testing |
+| [pjproject](https://github.com/pjsip/pjproject) | 2.6k ★ | SIP/media library — SDP and codec work |
+| [open5gs](https://github.com/open5gs/open5gs) | 2.5k ★ | 5G/LTE core — NF testing and deployment |
+| [free5GC](https://github.com/free5gc/free5gc) | 2.3k ★ | 5G core network — testing and docs |
+| [HOMER](https://github.com/sipcapture/homer) | 1.9k ★ | SIP capture/monitoring platform |
+| [baresip](https://github.com/baresip/baresip) | 2.0k ★ | Modular SIP user-agent |
+| [OpenSIPS](https://github.com/OpenSIPS/opensips) | 1.5k ★ | SIP server and proxy |
+| [OpenAirInterface](https://github.com/openairinterface/openairinterface5g) | OAI | 5G RAN implementation |
+| [Routr](https://github.com/fonoster/routr) | 1.7k ★ | Programmable SIP server |
 
 ---
 
-kambidi@gmail.com · Chennai, India
+### Career
+
+**Infosys Ltd** — Senior Technology Architect *(2016 – Present)*  
+- Architected VDDS provisioning platform for Verizon — Java/Spring Boot microservices on AWS serving global IP/Telecom service activation  
+- Led Comcast Business Voice engineering — SIP Trunking, Business Voice Edge, Commercial IMS, Cross Rate Center Porting  
+- Built and mentored teams of 10-15 engineers across design, development, and QA
+
+**TekWissen / TATA ELXSI** — Senior Architect / Senior Specialist *(2004 – 2016)*  
+- Certified BroadSoft R16/R17/R18 server complex in Comcast core voice network  
+- Integrated ACME-9200/4500 SBCs, certified 20+ CPE devices with CMTS infrastructure  
+- Built TELTAF voice automation framework for Comcast BCV platforms  
+- Designed LifeSize H.323-H.320 video conferencing gateway with AES-128 encryption
+
+**ITI Ltd R&D** — Executive Engineer / Research Scientist *(1997 – 2004)*  
+- Designed VoIP Voice Gateway (PSTN↔H.323), ISDN-PBX with BRI/PRI/SS7  
+- Built embedded telephone exchange for defense communications  
+- Hardware + software design on 80C31, 80C186, PPC platforms
+
+---
+
+### Education & Certifications
+
+| | |
+|:--|:--|
+| **M.Tech** | Electrical & Electronics Communications Engineering — **IIT Kharagpur** (1997) |
+| **B.Tech** | Electronics & Communications Engineering — JNTU Kakinada (1995) |
+| **Certifications** | BroadSoft NS/OM · Adtran AOS · Avaya |
+| **Award** | Extra Mile Award — TATA ELXSI |
+
+---
+
+### Key Standards & Protocols
+
+`RFC 3261` `RFC 3550` `RFC 4566` `RFC 3311` `RFC 3515` `RFC 4733` `ITU-T G.107` `ITU-T G.711` `ITU-T G.729`  
+`3GPP TS 23.228` `3GPP TS 29.228` `3GPP TS 23.501` `3GPP TS 28.530` `ETSI GS NFV-MAN 001`  
+`DOCSIS 3.1` `PacketCable 2.0` `SS7 MTP L1/L2/L3` `ISDN PRI/BRI`
+
+---
+
+<p align="center">
+  <b>kambidi@gmail.com</b> · Chennai, India · <a href="https://github.com/kambidi1973">github.com/kambidi1973</a>
+</p>
